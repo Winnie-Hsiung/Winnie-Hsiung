@@ -36,7 +36,7 @@ I work at the intersection of **glycan & polysaccharide informatics**, **biomedi
         <br />
         <li>
           <strong><a href="https://github.com/Winnie-Hsiung/glycovir-app">glycovir-app</a></strong><br />
-          Glycan structure annotation from literature. Combined with keyword search on PubMed/PMC.<br />
+          Glycan structure annotation from literature. Combined with keyword search on PubMed and PMC.<br />
           <a href="https://winnie-hsiung.github.io/glycovir-app/"><strong>Launch Web App & PWA →</strong></a>
         </li>
         <br />
