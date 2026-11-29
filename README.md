@@ -52,7 +52,7 @@ I work at the intersection of **glycan & polysaccharide informatics**, **biomedi
       <ul>
         <li>
           <strong><a href="https://github.com/Winnie-Hsiung/glycovir-ner">GlycoVir-NER</a></strong><br />
-          Named entity recognition model for glycan/polysaccharide and virus annotation on PubMed abstracts.
+          Named entity recognition model for glycan/polysaccharide and virus annotation on PubMed abstracts. (extened app: glycovir-app)
         </li>
         <br />
         <li>
