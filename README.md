@@ -35,6 +35,12 @@ I work at the intersection of **glycan & polysaccharide informatics**, **biomedi
         </li>
         <br />
         <li>
+          <strong><a href="https://github.com/Winnie-Hsiung/glycovir-app">glycovir-app</a></strong><br />
+          Glycan structure annotation from literature. Combined with keyword search on PubMed/PMC.<br />
+          <a href="https://winnie-hsiung.github.io/glycovir-app/"><strong>Launch Web App & PWA →</strong></a>
+        </li>
+        <br />
+        <li>
           <strong><a href="https://github.com/Winnie-Hsiung/Phd-postdoc-board">PhD &amp; Postdoc Board</a></strong><br />
           Curated web board for sharing academic PhD and postdoctoral opportunities.
         </li>
