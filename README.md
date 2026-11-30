@@ -84,6 +84,8 @@ I work at the intersection of **glycan & polysaccharide informatics**, **biomedi
 
 - [euroglyco.com](https://euroglyco.com)
 - [online.columbia.edu/category/seminars/](https://online.columbia.edu/category/seminars/)
+- [canadianglycomics.ca/training/webinar-series/](https://canadianglycomics.ca/training/webinar-series/)
+  
 
 
 ---
