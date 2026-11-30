@@ -80,10 +80,10 @@ I work at the intersection of **glycan & polysaccharide informatics**, **biomedi
 
 ---
 
-### Online Webners - share for education
+### Online Webners - Biomedical and Glycobiological Informatics Outreach Collection
 
-- euroglyco.com
-- online.columbia.edu/category/seminars/
+- [euroglyco.com](https_;//euroglyco.com)
+- [online.columbia.edu/category/seminars/](https://online.columbia.edu/category/seminars/)
 
 
 ---
