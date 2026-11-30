@@ -78,6 +78,18 @@ I work at the intersection of **glycan & polysaccharide informatics**, **biomedi
 `Python` · `Biomedical NLP / NER` · `Glycoinformatics` · `MySQL` · `JavaScript / React` · `PWA` · `Photoshop` · `UI Design`
 
 
+---
+
+### Online Webners - share for education
+
+euroglyco.com
+online.columbia.edu/category/seminars/
+
+
+---
+
+
+
 
 
 
