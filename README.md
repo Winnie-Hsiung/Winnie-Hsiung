@@ -87,7 +87,7 @@ I work at the intersection of **glycan & polysaccharide informatics**, **biomedi
 - [online.columbia.edu/category/seminars](https://online.columbia.edu/category/seminars/)
 - [canadianglycomics.ca/training/webinar-series](https://canadianglycomics.ca/training/webinar-series/)
 - [innovativegenomics.org/events](https://innovativegenomics.org/events/)
-- [biocontrolseminars.org/](https://www.biocontrolseminars.org/)
+- [biocontrolseminars.org](https://www.biocontrolseminars.org/)
   
 
 
