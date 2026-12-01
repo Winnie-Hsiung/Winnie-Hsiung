@@ -46,6 +46,7 @@ I work at the intersection of **glycan & polysaccharide informatics**, **biomedi
           Curated web board for sharing academic PhD and postdoctoral opportunities.<br />
           <a href="https://winnie-hsiung.github.io/Phd-postdoc-board/"><strong>Launch Web App & PWA →</strong></a>
         </li>
+        <br />
       </ul>
     </td>
     <td width="50%" valign="top">
