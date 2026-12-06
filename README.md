@@ -6,7 +6,8 @@
 
 **Biomedical Data Researcher · Glycoinformatics & Science Web Apps**  
 Soka University, Japan
-- Founder of Nework Atlas: https://nework-atlas.pages.dev/
+
+Founder of Nework Atlas: https://nework-atlas.pages.dev/
 
 <br />
 
